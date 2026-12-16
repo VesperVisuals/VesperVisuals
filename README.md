@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="vesper-youtube-banner-safe-2560x1440.jpg" alt="Vesper Visuals" width="100%">
+  <img src="ChatGPT_Image_Dec_16__2026__02_50_39_AM.png" alt="Vesper Visuals" width="100%">
 </p>
 
 # Vesper | فيسبر
